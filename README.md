@@ -5,6 +5,7 @@
 - `outlines/`：本文の部品となる構想と、その組み立て方
 - `本文/`：構想を統合して書いた完成稿
 - `docs/`：手引き・參照資料・本文の見本など。それぞれ用途別の下位directoryに收める。
+- `docs/research/`：槪說の調査・構想記錄
 - `README.md`・`AGENTS.md`・`LICENSE`：repositoryの入口・作成規則・利用條件としてroot directoryに置く。
 
 ## license
