@@ -1,0 +1,4 @@
+interface:
+  display_name: "火星帝國の構想整理"
+  short_description: "火星帝國槪說の構想を聞き取り、整理して本文前の準備を進める"
+  default_prompt: "$mars-empire-planning で火星帝國槪說の[話題]を整理してください。必要なら質問してください。"
