@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "cosense": {
+      "commit": "5ec30d35118b2f5a031b41bd1a4b730aa9241a25",
+      "computedHash": "a55c51e9f91a62dbe8137d2173146c0f32702820945c3772eb3aab5413cdec2c",
+      "skillPath": "skills/cosense/SKILL.md",
+      "source": "helpfeel/cosense-cli",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
