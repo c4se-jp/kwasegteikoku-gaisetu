@@ -1,9 +1,10 @@
 ---
+
 name: cosense
 description: >-
-  Cosense（旧Scrapbox）のページを読み・調べ・編集するスキル。
-  ユーザーが「Cosenseで〇〇調べて」「このCosenseページ読んで」「Scrapboxで〇〇」「scrapbox.ioやcosen.seのページを見て」「このページにコメントを追記して」等と言った時と、scrapbox.ioやcosen.seのURLだけを渡された時に使用する。
-  cosense CLIを使ってページを取得し、ユーザーの問いに情報源を示しながら答える。
+Cosense（旧Scrapbox）のページを読み・調べ・編集するスキル。
+ユーザーが「Cosenseで〇〇調べて」「このCosenseページ読んで」「Scrapboxで〇〇」「scrapbox.ioやcosen.seのページを見て」「このページにコメントを追記して」等と言った時と、scrapbox.ioやcosen.seのURLだけを渡された時に使用する。
+cosense CLIを使ってページを取得し、ユーザーの問いに情報源を示しながら答える。
 ---
 
 # Cosense Skill 手順書
